@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Intervue Live Poll</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg:#0f172a;        /* slate-900 */
+        --panel:#111827;     /* gray-900 */
+        --muted:#6b7280;     /* gray-500 */
+        --primary:#22c55e;   /* green-500 */
+        --accent:#3b82f6;    /* blue-500 */
+        --danger:#ef4444;    /* red-500 */
+        --card:#0b1220;      /* deep panel */
+        --ring:#1f2937;      /* gray-800 */
+      }
+      * { box-sizing: border-box; }
+      body { margin:0; font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto; background: linear-gradient(180deg, #0b1020, #0f172a); color:white; }
+      .container { max-width:1100px; margin:0 auto; padding:24px; }
+      .nav { display:flex; align-items:center; justify-content:space-between; padding:16px 0; }
+      .brand { display:flex; gap:10px; align-items:center; font-weight:700; letter-spacing:.3px; }
+      .badge { color:#9ca3af; font-size:12px; padding:2px 8px; border:1px solid #334155; border-radius:999px; }
+      .grid { display:grid; grid-template-columns: 1fr 360px; gap:20px; }
+      .card { background: radial-gradient(1200px 400px at -10% -50%, rgba(67,56,202,.25), transparent), var(--card); border:1px solid #1f2937; border-radius:18px; padding:18px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+      .sectionTitle { font-weight:600; font-size:18px; margin:0 0 12px 0; }
+      .label { display:block; color:#cbd5e1; font-size:13px; margin-bottom:6px; }
+      input[type=text], input[type=number] { width:100%; background:#0b1020; color:#e5e7eb; border:1px solid #1f2937; border-radius:12px; padding:10px 12px; outline:none; }
+      input[type=text]:focus, input[type=number]:focus { border-color:#3b82f6; box-shadow:0 0 0 3px rgba(59,130,246,0.2); }
+      .btn { background:linear-gradient(180deg,#1d4ed8,#1e40af); border:none; color:white; padding:10px 14px; border-radius:12px; font-weight:600; cursor:pointer; }
+      .btn.secondary { background:#111827; border:1px solid #1f2937; }
+      .btn.success { background: linear-gradient(180deg,#16a34a,#15803d); }
+      .btn.warn { background: linear-gradient(180deg,#ef4444,#b91c1c); }
+      .stack { display:flex; gap:10px; flex-wrap:wrap; }
+      .pill { background:#111827; border:1px solid #1f2937; padding:8px 10px; border-radius:999px; color:#cbd5e1; font-size:12px; }
+      .list { list-style:none; padding:0; margin:0; }
+      .list li { padding:8px 10px; border-bottom:1px solid #1f2937; display:flex; justify-content:space-between; color:#cbd5e1; }
+      .resultBar { height:10px; background:#0b1020; border-radius:999px; border:1px solid #1f2937; overflow:hidden; }
+      .resultFill { height:100%; background:linear-gradient(90deg,#22c55e,#3b82f6); }
+      .chat { display:flex; flex-direction:column; gap:10px; height:420px; }
+      .chatLog { flex:1; overflow:auto; background:#0b1020; border:1px solid #1f2937; border-radius:12px; padding:10px; }
+      .chatItem { margin-bottom:8px; }
+      .chatFrom { font-size:12px; color:#9ca3af; }
+      .chatInput { display:flex; gap:8px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
